@@ -1,0 +1,104 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Advanced Guitar Techniques",
+      "slug": "advanced-guitar-techniques",
+      "description": "Master advanced guitar skills including fingerstyle, tapping, and soloing.",
+      "price": 149.99,
+      "instructor": "Jane Smith",
+      "isFeatured": false,
+      "image": "/courses/advanced-guitar.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Piano for Beginners",
+      "slug": "piano-for-beginners",
+      "description": "Start your piano journey with basic chords, scales, and simple songs.",
+      "price": 89.99,
+      "instructor": "Michael Brown",
+      "isFeatured": true,
+      "image": "/courses/piano.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Music Theory Essentials",
+      "slug": "music-theory-essentials",
+      "description": "Understand the foundation of music theory including notes, chords, and harmony.",
+      "price": 79.99,
+      "instructor": "Emily Clark",
+      "isFeatured": false,
+      "image": "/courses/music-theory.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Drum Basics",
+      "slug": "drum-basics",
+      "description": "Learn basic drum patterns, rhythm, and coordination techniques.",
+      "price": 99.99,
+      "instructor": "Chris Lee",
+      "isFeatured": true,
+      "image": "/courses/drums.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Violin Masterclass",
+      "slug": "violin-masterclass",
+      "description": "Enhance your violin skills with advanced techniques and classical pieces.",
+      "price": 129.99,
+      "instructor": "Sophia Turner",
+      "isFeatured": false,
+      "image": "/courses/violin.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Singing & Vocal Training",
+      "slug": "singing-vocal-training",
+      "description": "Improve your vocal range, pitch, and singing techniques.",
+      "price": 109.99,
+      "instructor": "David Wilson",
+      "isFeatured": true,
+      "image": "/courses/singing.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Music Production Basics",
+      "slug": "music-production-basics",
+      "description": "Learn how to create and mix music using digital audio workstations.",
+      "price": 159.99,
+      "instructor": "Olivia Martinez",
+      "isFeatured": false,
+      "image": "/courses/production.jpg"
+    },
+    {
+      "id": 9,
+      "title": "DJ Mixing Course",
+      "slug": "dj-mixing-course",
+      "description": "Master DJ equipment and learn how to mix tracks like a professional DJ.",
+      "price": 119.99,
+      "instructor": "Liam Anderson",
+      "isFeatured": true,
+      "image": "/courses/dj.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Ukulele for Beginners",
+      "slug": "ukulele-for-beginners",
+      "description": "A fun and easy introduction to playing the ukulele with simple songs.",
+      "price": 69.99,
+      "instructor": "Emma Johnson",
+      "isFeatured": false,
+      "image": "/courses/ukulele.jpg"
+    }
+  ]
+}
