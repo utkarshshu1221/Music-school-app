@@ -18,7 +18,7 @@
       "price": 149.99,
       "instructor": "Jane Smith",
       "isFeatured": false,
-      "image": "/courses/advanced-guitar.jpg"
+      "image": "/courses/blues.jpg"
     },
     {
       "id": 3,
@@ -38,7 +38,7 @@
       "price": 79.99,
       "instructor": "Emily Clark",
       "isFeatured": false,
-      "image": "/courses/music-theory.jpg"
+      "image": "/courses/song-writing.jpg"
     },
     {
       "id": 5,
@@ -48,7 +48,7 @@
       "price": 99.99,
       "instructor": "Chris Lee",
       "isFeatured": true,
-      "image": "/courses/drums.jpg"
+      "image": "/courses/drumming.jpg"
     },
     {
       "id": 6,
@@ -58,7 +58,7 @@
       "price": 129.99,
       "instructor": "Sophia Turner",
       "isFeatured": false,
-      "image": "/courses/violin.jpg"
+      "image": "/courses/classical-music.jpg"
     },
     {
       "id": 7,
@@ -68,7 +68,7 @@
       "price": 109.99,
       "instructor": "David Wilson",
       "isFeatured": true,
-      "image": "/courses/singing.jpg"
+      "image": "/courses/vocalist.jpg"
     },
     {
       "id": 8,
@@ -78,7 +78,7 @@
       "price": 159.99,
       "instructor": "Olivia Martinez",
       "isFeatured": false,
-      "image": "/courses/production.jpg"
+      "image": "/courses/music-prod.jpg"
     },
     {
       "id": 9,
@@ -88,7 +88,7 @@
       "price": 119.99,
       "instructor": "Liam Anderson",
       "isFeatured": true,
-      "image": "/courses/dj.jpg"
+      "image": "/courses/edm.jpg"
     },
     {
       "id": 10,
@@ -98,7 +98,7 @@
       "price": 69.99,
       "instructor": "Emma Johnson",
       "isFeatured": false,
-      "image": "/courses/ukulele.jpg"
+      "image": "/courses/jazz.jpg"
     }
   ]
 }
